@@ -272,9 +272,9 @@ const AboutScreen = () => {
               size="m"
               color={themeColors[theme]['primary']}
               type="link"
-              onPress={() => handleLinkPress('https://www.krivtsoff.site/')}
+              onPress={() => handleLinkPress('https://www.krivtsoff.online/')}
             >
-              www.krivtsoff.site
+              www.krivtsoff.online
             </TextCustom>
           </TextCustom>
           <TextCustom size="m" color={themeColors[theme]['text-secondary']}>
