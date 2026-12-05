@@ -284,10 +284,10 @@ const AboutScreen = () => {
               color={themeColors[theme]['primary']}
               type="link"
               onPress={() =>
-                handleLinkPress('https://github.com/jesuisstan/deezeroom')
+                handleLinkPress('https://github.com/cyberstank/deezeroom')
               }
             >
-              github.com/jesuisstan/deezeroom
+              github.com/cyberstank/deezeroom
             </TextCustom>
           </TextCustom>
         </View>
@@ -1052,10 +1052,10 @@ const AboutScreen = () => {
             size="s"
             type="link"
             onPress={() =>
-              handleLinkPress('https://github.com/jesuisstan/deezeroom')
+              handleLinkPress('https://github.com/cyberstank/deezeroom')
             }
           >
-            jesuisstan/deezeroom
+            cyberstank/deezeroom
           </TextCustom>
         </TextCustom>
       </View>
