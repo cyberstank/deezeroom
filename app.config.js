@@ -1,7 +1,7 @@
 module.exports = () => ({
   expo: {
     name: 'deezeroom',
-    owner: 'jesuisstan',
+    owner: 'cyberstank',
     slug: 'deezeroom',
     version: '2.54.2',
     orientation: 'portrait',
