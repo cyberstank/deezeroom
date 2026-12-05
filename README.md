@@ -3,7 +3,7 @@
 A complete mobile solution focused on music and collaborative user experience. Built with React Native, Expo, Firebase, and a separate Next.js GraphQL API server.
 
 **Live API Server:** [https://deezeroom-server.vercel.app/](https://deezeroom-server.vercel.app/)  
-**Server Repository:** [https://github.com/jesuisstan/deezeroom-server](https://github.com/jesuisstan/deezeroom-server)
+**Server Repository:** [https://github.com/cyberstank/deezeroom-server](https://github.com/cyberstank/deezeroom-server)
 
 Get started with [EAS Hosting](https://docs.expo.dev/eas/hosting/introduction/).
 
@@ -93,7 +93,7 @@ DeezerRoom uses a **hybrid backend architecture** combining:
 
 - **GraphQL API Server** (Next.js) - Separate server for music data operations
   - **Deployed at:** [https://deezeroom-server.vercel.app/](https://deezeroom-server.vercel.app/)
-  - **Repository:** [https://github.com/jesuisstan/deezeroom-server](https://github.com/jesuisstan/deezeroom-server)
+  - **Repository:** [https://github.com/cyberstank/deezeroom-server](https://github.com/cyberstank/deezeroom-server)
   - Provides GraphQL API endpoints for Deezer music data (tracks, artists, albums)
   - Handles search queries, popular tracks, and batch artist fetching
   - Built with Next.js 16, GraphQL Yoga, and TypeScript
@@ -256,9 +256,9 @@ graph TD
 
 ### Important links
 
-- **Android DEV build apk**: version 2.54.1, 26/11/2025. [Download](https://expo.dev/accounts/jesuisstan/projects/deezeroom/builds/d4dc8826-0368-4636-b5c2-bfc04b90c485) the .apk file
-- **Android PRODUCTION build apk**: version 2.54.2, 27/11/2025. [Download](https://expo.dev/accounts/jesuisstan/projects/deezeroom/builds/4afdc100-94ae-44ae-a3b2-6611e0a32865) the .apk file
-- **DeezeRoom WEB App**: Github [codebase](https://github.com/jesuisstan/deezeroom). Deployed on Expo, available [here](https://deezeroom.expo.app)
-- **DeezeRoom graphQL API (server)**: Github [codebase](https://github.com/jesuisstan/deezeroom-server). Deployed on Vercel, available [here](https://deezeroom-server.vercel.app/)
+- **Android DEV build apk**: version 2.54.1, 26/11/2025. [Download](https://expo.dev/accounts/cyberstank/projects/deezeroom/builds/d4dc8826-0368-4636-b5c2-bfc04b90c485) the .apk file
+- **Android PRODUCTION build apk**: version 2.54.2, 27/11/2025. [Download](https://expo.dev/accounts/cyberstank/projects/deezeroom/builds/4afdc100-94ae-44ae-a3b2-6611e0a32865) the .apk file
+- **DeezeRoom WEB App**: Github [codebase](https://github.com/cyberstank/deezeroom). Deployed on Expo, available [here](https://deezeroom.expo.app)
+- **DeezeRoom graphQL API (server)**: Github [codebase](https://github.com/cyberstank/deezeroom-server). Deployed on Vercel, available [here](https://deezeroom-server.vercel.app/)
 - **Firebase console**: available [here](https://console.firebase.google.com/u/0/project/deezeroom-1bc3c/firestore/databases/-default-/data/)
-- **EXPO dev project**: Expo development console is available [here](https://expo.dev/accounts/jesuisstan/projects/deezeroom)
+- **EXPO dev project**: Expo development console is available [here](https://expo.dev/accounts/cyberstank/projects/deezeroom)
